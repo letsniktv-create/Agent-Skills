@@ -1,0 +1,15 @@
+interface:
+  display_name: interview
+  short_description: Kläre Anforderungen durch ein adaptives Interview, wenn ausdrücklich
+    gewünscht oder wenn eine offene Nutzerentscheidung die Richtung des aktuellen
+    Auftrags wesentlich ändert und sich nicht sinnvoll ableiten lässt. Überspringe
+    reine Ideensuche, Feinschliff und bloß fehlende Dateien oder feststehende Werte.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
