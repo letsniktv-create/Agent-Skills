@@ -1,0 +1,15 @@
+interface:
+  display_name: pdf precision
+  short_description: Prüfe PDF-Inhalte, wenn die Antwort von exakten Zahlen, Fristen,
+    Bedingungen, Zitaten oder der Anordnung auf der Seite abhängt. Gilt auch für kurze
+    Folgefragen und bereits extrahierten PDF-Text. Überspringe reine Themenfragen,
+    Dateiverwaltung und PDF-Erstellung ohne Quellenauswertung.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
